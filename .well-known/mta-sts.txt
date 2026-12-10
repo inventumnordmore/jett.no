@@ -1,0 +1,4 @@
+version: STSv1
+mode: execute
+max_age: 86400
+mx: jett-no.mail.protection.outlook.com
